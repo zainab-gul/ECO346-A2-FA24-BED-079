@@ -1,0 +1,401 @@
+{
+ "n_cross_section": 137,
+ "ranks": {
+  "ITA": {
+   "I1": 29,
+   "I2": 28,
+   "I3": 35
+  },
+  "PRT": {
+   "I1": 30,
+   "I2": 30,
+   "I3": 27
+  },
+  "KHM": {
+   "I1": 106,
+   "I2": 106,
+   "I3": 92
+  },
+  "MUS": {
+   "I1": 85,
+   "I2": 83,
+   "I3": 80
+  },
+  "URY": {
+   "I1": 34,
+   "I2": 34,
+   "I3": 29
+  },
+  "PAK": {
+   "I1": 116,
+   "I2": 117,
+   "I3": 128
+  }
+ },
+ "index_values": {
+  "ITA": {
+   "I1": 0.9141,
+   "I2": 0.9099,
+   "I3": 0.8301
+  },
+  "PRT": {
+   "I1": 0.9037,
+   "I2": 0.9007,
+   "I3": 0.8446
+  },
+  "KHM": {
+   "I1": 0.6462,
+   "I2": 0.5823,
+   "I3": 0.6673
+  },
+  "MUS": {
+   "I1": 0.7583,
+   "I2": 0.7373,
+   "I3": 0.711
+  },
+  "URY": {
+   "I1": 0.8902,
+   "I2": 0.8885,
+   "I3": 0.8373
+  },
+  "PAK": {
+   "I1": 0.5484,
+   "I2": 0.457,
+   "I3": 0.497
+  }
+ },
+ "mean_abs_rank_change_I1_to_I2_all": 2.510948905109489,
+ "mean_abs_rank_change_I1_to_I3_all": 4.37956204379562,
+ "mean_abs_rank_change_I1_to_I2_six": 0.6666666666666666,
+ "mean_abs_rank_change_I1_to_I3_six": 7.5,
+ "max_abs_rank_change_I1_to_I2_all": 29,
+ "max_abs_rank_change_I1_to_I3_all": 18,
+ "spearman_I1_I2": 0.9934241230608395,
+ "spearman_I1_I3": 0.9887664046894544,
+ "spearman_order": [
+  "lfp_female",
+  "ter_gross",
+  "fertility",
+  "u5mr",
+  "life_exp",
+  "gdppc_ppp",
+  "internet",
+  "urban"
+ ],
+ "mean_abs_rho_by_indicator": {
+  "gdppc_ppp": 0.7000067837794371,
+  "life_exp": 0.686939557569598,
+  "u5mr": 0.6880275137783494,
+  "ter_gross": 0.6356152709121908,
+  "internet": 0.6639574445823712,
+  "lfp_female": 0.04372291467100687,
+  "fertility": 0.630391653293161,
+  "urban": 0.5550887848316034
+ },
+ "mean_rho_by_indicator": {
+  "gdppc_ppp": 0.23804214432993817,
+  "life_exp": 0.21370625600384305,
+  "u5mr": -0.4516744304766149,
+  "ter_gross": 0.19207229229201322,
+  "internet": 0.23622881236876378,
+  "lfp_female": 0.005182498902534752,
+  "fertility": -0.39403856999142667,
+  "urban": 0.23101417551038533
+ },
+ "rho_lfp_female": {
+  "gdppc_ppp": 0.13,
+  "life_exp": -0.01,
+  "u5mr": -0.06,
+  "ter_gross": 0.01,
+  "internet": 0.03,
+  "fertility": -0.07,
+  "urban": 0.0
+ },
+ "rho_pairs_highlight": {
+  "gdp_life": 0.860613810741688,
+  "gdp_u5mr": -0.8506310158710818,
+  "gdp_internet": 0.8616072470422912,
+  "fert_u5mr": 0.8272357915560705,
+  "urban_gdp": 0.675437654895883
+ },
+ "scores_six_countries": {
+  "ITA": {
+   "gdppc_ppp": 0.948,
+   "life_exp": 0.984,
+   "u5mr": 0.986,
+   "ter_gross": 0.759,
+   "internet": 0.892,
+   "lfp_female": 0.41
+  },
+  "PRT": {
+   "gdppc_ppp": 0.913,
+   "life_exp": 0.96,
+   "u5mr": 0.984,
+   "ter_gross": 0.777,
+   "internet": 0.885,
+   "lfp_female": 0.549
+  },
+  "KHM": {
+   "gdppc_ppp": 0.642,
+   "life_exp": 0.782,
+   "u5mr": 0.908,
+   "ter_gross": 0.214,
+   "internet": 0.685,
+   "lfp_female": 0.773
+  },
+  "MUS": {
+   "gdppc_ppp": 0.85,
+   "life_exp": 0.828,
+   "u5mr": 0.923,
+   "ter_gross": 0.458,
+   "internet": 0.733,
+   "lfp_female": 0.475
+  },
+  "URY": {
+   "gdppc_ppp": 0.872,
+   "life_exp": 0.897,
+   "u5mr": 0.963,
+   "ter_gross": 0.8,
+   "internet": 0.92,
+   "lfp_female": 0.573
+  },
+  "PAK": {
+   "gdppc_ppp": 0.605,
+   "life_exp": 0.735,
+   "u5mr": 0.72,
+   "ter_gross": 0.109,
+   "internet": 0.573,
+   "lfp_female": 0.24
+  }
+ },
+ "world_median_scores": {
+  "gdppc_ppp": 0.815,
+  "life_exp": 0.862,
+  "u5mr": 0.948,
+  "ter_gross": 0.535,
+  "internet": 0.855,
+  "lfp_female": 0.537
+ },
+ "n_panel": 141,
+ "q3": {
+  "base_year": 1950,
+  "gdppc_1950": 5582.0,
+  "gdppc_2022": 36224.29371800584,
+  "avg_growth_1950_2022": 2.6,
+  "growth_subperiods": {
+   "1950-1973": 4.83,
+   "1973-1990": 2.52,
+   "1990-2007": 1.96,
+   "2007-2022": -0.02,
+   "2000-2022": 0.46
+  },
+  "peak_year": 2007,
+  "peak_value": 36310.7349426204,
+  "last_years": {
+   "2016": {
+    "gdppc": 34120.4,
+    "ma5_level": 34184.5,
+    "hp_trend_level": 34307.7
+   },
+   "2017": {
+    "gdppc": 34754.8,
+    "ma5_level": 34604.3,
+    "hp_trend_level": 34352.1
+   },
+   "2018": {
+    "gdppc": 35149.8,
+    "ma5_level": 34346.2,
+    "hp_trend_level": 34420.9
+   },
+   "2019": {
+    "gdppc": 35407.2,
+    "ma5_level": 34487.3,
+    "hp_trend_level": 34507.3
+   },
+   "2020": {
+    "gdppc": 32385.3,
+    "ma5_level": 34774.1,
+    "hp_trend_level": 34611.5
+   },
+   "2021": {
+    "gdppc": 34827.1,
+    "ma5_level": NaN,
+    "hp_trend_level": 34743.0
+   },
+   "2022": {
+    "gdppc": 36224.3,
+    "ma5_level": NaN,
+    "hp_trend_level": 34888.1
+   }
+  },
+  "hp_trend_growth_pct": {
+   "2015": -0.1,
+   "2016": 0.03,
+   "2017": 0.13,
+   "2018": 0.2,
+   "2019": 0.25,
+   "2020": 0.3,
+   "2021": 0.38,
+   "2022": 0.42
+  },
+  "ma5_growth_pct": {
+   "2015": 0.43,
+   "2016": 1.07,
+   "2017": 1.22,
+   "2018": -0.75,
+   "2019": 0.41,
+   "2020": 0.83,
+   "2021": null,
+   "2022": null
+  },
+  "last_ma5_year": 2020,
+  "actual_growth_pct_2015_2022": {
+   "2015": 0.93,
+   "2016": 1.48,
+   "2017": 1.84,
+   "2018": 1.13,
+   "2019": 0.73,
+   "2020": -8.92,
+   "2021": 7.27,
+   "2022": 3.93
+  },
+  "hp_cycle_2018_2022": {
+   "2018": 0.021,
+   "2019": 0.0257,
+   "2020": -0.0665,
+   "2021": 0.0024,
+   "2022": 0.0376
+  }
+ },
+ "q4": {
+  "doubling_year": {
+   "ITA": 1963,
+   "PRT": 1967,
+   "KHM": 1985,
+   "MUS": 1979,
+   "URY": 2008,
+   "PAK": 1983
+  },
+  "event_window_end_t": {
+   "ITA": 25,
+   "PRT": 25,
+   "KHM": 25,
+   "MUS": 25,
+   "URY": 14,
+   "PAK": 25
+  },
+  "index_at_t_plus_10_and_end": {
+   "ITA": {
+    "t+10": 146.4,
+    "end": 213.7
+   },
+   "PRT": {
+    "t+10": 159.9,
+    "end": 260.4
+   },
+   "KHM": {
+    "t+10": 93.5,
+    "end": 157.6
+   },
+   "MUS": {
+    "t+10": 137.0,
+    "end": 188.3
+   },
+   "URY": {
+    "t+10": 132.5,
+    "end": 135.7
+   },
+   "PAK": {
+    "t+10": 133.7,
+    "end": 203.4
+   }
+  },
+  "sd_six_sample": {
+   "1950": 0.91,
+   "2022": 0.91
+  },
+  "sd_six_population": {
+   "1950": 0.83,
+   "2022": 0.83
+  },
+  "sd_world_sample": {
+   "1950": 0.94,
+   "2022": 1.27
+  },
+  "sd_six_min_max_year": {
+   "max": 1998,
+   "max_val": 1.19,
+   "min": 2020,
+   "min_val": 0.89
+  },
+  "sd_world_min_max_year": {
+   "max": 2007,
+   "max_val": 1.29,
+   "min": 1952,
+   "min_val": 0.93
+  },
+  "gdppc_1950_2022": {
+   "ITA": [
+    5582.0,
+    36224.29371800584
+   ],
+   "PRT": [
+    3325.0,
+    28992.0582921732
+   ],
+   "KHM": [
+    768.0,
+    3944.2467702969593
+   ],
+   "MUS": [
+    3942.0,
+    20643.093950299542
+   ],
+   "URY": [
+    7015.0,
+    20181.93966293775
+   ],
+   "PAK": [
+    1025.0,
+    5531.722973318852
+   ]
+  },
+  "avg_growth_1950_2022": {
+   "ITA": 2.6,
+   "PRT": 3.01,
+   "KHM": 2.27,
+   "MUS": 2.3,
+   "URY": 1.47,
+   "PAK": 2.34
+  },
+  "avg_growth_world_median": 2.06,
+  "world_rank_gdppc_1950_2022": {
+   "ITA": [
+    25,
+    30
+   ],
+   "PRT": [
+    46,
+    38
+   ],
+   "KHM": [
+    124,
+    104
+   ],
+   "MUS": [
+    32,
+    47
+   ],
+   "URY": [
+    19,
+    49
+   ],
+   "PAK": [
+    107,
+    93
+   ]
+  },
+  "doubling_year_world_median": 1976,
+  "n_world_never_doubled": 15
+ }
+}
